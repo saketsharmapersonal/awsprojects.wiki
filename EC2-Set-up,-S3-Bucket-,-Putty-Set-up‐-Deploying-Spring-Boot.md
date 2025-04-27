@@ -3,3 +3,8 @@
 Set up details
 Custom TCP, Port 8080, ipV4 Anywhere
 
+## S3 set up
+2. 
+
+
+
